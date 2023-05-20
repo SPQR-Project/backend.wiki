@@ -4,6 +4,6 @@
 ### Mobile: 
 
 **Default/Menu View** 
-| Method | 기능 | URL  |
+| Method | Feature | URL  |
 | ----- |  ---- | ---- |
-| GET | [전체 메뉴 조회]() | /menu_m/:restaurant_id/:branch_id/:table_number/|
+| GET | [Get all menu](https://github.com/SPQR-Project/backend/wiki/Get-all-menu) | `/menu_m/:restaurant_id/:branch_id/:table_number/`|
