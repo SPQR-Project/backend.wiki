@@ -1,7 +1,7 @@
 
 ## BaseURL: 
 
-#### Mobile: 
+### Mobile: 
 
 **홈 탭** 
 | Method | 기능 | URL  |
@@ -47,7 +47,7 @@
 
 <br/>
 
-#### Web: 
+### Web: 
 
 **홈 탭** 
 | Method | 기능 | URL  |
