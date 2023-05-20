@@ -1,7 +1,7 @@
 
 |Method|url|view|request|
 |------|---|---|---|
-|GET|`/menu_m/:restaurant_id/:branch_id/:table_number/`|Default/Menu View||
+|GET|`/menu_m/:restaurant_id/:branch_id/:table_number/`|Default&Menu View||
 
 **- 의문점 1: 테이블 별로 내려주는 메뉴가 다른건지? 그렇지 않다면 GET Method에서는 :table_number가 필요할까?**
 - 어차피 테이블 넘버는 프론트 쪽에서 들고 있으니까 POST Method로 손님 -> 가게한테 주문서를 보낼때만 필요할 듯
