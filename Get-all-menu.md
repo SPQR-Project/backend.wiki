@@ -8,7 +8,7 @@
 
 ## ↘️ Response
 
-Route: `/menu_m/:1/:1/:1/`
+Route: `/menu_m/1/1/1/`
 
 ### 🔵 success 
 
