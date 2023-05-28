@@ -1,6 +1,6 @@
 
-**BaseURL: https//52.78.33.141:3000** \
-https://docs.google.com/spreadsheets/u/1/d/1K0lhYTUBM3vKsy73GGHFhhwM4FKYeNbyPBb-KztJ-VU/edit
+- BaseURL: https//52.78.33.141:3000
+- [API Specifications](https://docs.google.com/spreadsheets/u/1/d/1K0lhYTUBM3vKsy73GGHFhhwM4FKYeNbyPBb-KztJ-VU/edit)
 
 ## APIs
 ### Mobile
