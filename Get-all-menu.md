@@ -11,40 +11,142 @@
 
 ## ↘️ Response
 
+입력: `/menu_m/:1/:1/:1/`
 
 ### 🔵 success 
 
 ```JSON
 {
-  "menu": [
-    {
-      "category_name": "Main Category 1",
-      "main_menus": [
-        {
-          "id": 1,
-          "name": "Main Menu 1",
-          "price": 20000,
-          "description": "Main Menu 1 Description",
-          "image_url": "Main Menu 1 Image URL",
-          "option_categories": [
+    "status": 200,
+    "success": true,
+    "message": "Get mobile Menu Success",
+    "data": {
+        "menu": [
             {
-              "option_category_name": "Option Category 1",
-              "option_menus": [
-                {
-                  "id": 1,
-                  "name": "Option Menu 1",
-                  "price": 1000,
-                  "description": "Option menu 1 Description"
-                }
-              ]
+                "category_name": "메뉴",
+                "main_menus": [
+                    {
+                        "id": 1,
+                        "name": "콤보라이스",
+                        "price": 11900,
+                        "description": "Description 1",
+                        "image_url": "image1.jpg",
+                        "option_categories": [
+                            {
+                                "option_category_name": "사이드",
+                                "option_menus": [
+                                    {
+                                        "id": 1,
+                                        "name": "감자튀김",
+                                        "price": 1000,
+                                        "description": "Option Description A"
+                                    },
+                                    {
+                                        "id": 2,
+                                        "name": "나초",
+                                        "price": 1000,
+                                        "description": "Option Description B"
+                                    }
+                                ]
+                            },
+                            {
+                                "option_category_name": "음료수",
+                                "option_menus": [
+                                    {
+                                        "id": 3,
+                                        "name": "콜라",
+                                        "price": 1000,
+                                        "description": "Option Description C"
+                                    },
+                                    {
+                                        "id": 4,
+                                        "name": "스프라이트",
+                                        "price": 1000,
+                                        "description": "Option Description C"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "id": 2,
+                        "name": "치킨 오버 라이스",
+                        "price": 11700,
+                        "description": "Description 2",
+                        "image_url": "image2.jpg",
+                        "option_categories": [
+                            {
+                                "option_category_name": "사이드",
+                                "option_menus": [
+                                    {
+                                        "id": 5,
+                                        "name": "감자튀김",
+                                        "price": 1000,
+                                        "description": "Option Description A"
+                                    },
+                                    {
+                                        "id": 6,
+                                        "name": "나초",
+                                        "price": 1000,
+                                        "description": "Option Description B"
+                                    }
+                                ]
+                            },
+                            {
+                                "option_category_name": "음료수",
+                                "option_menus": [
+                                    {
+                                        "id": 7,
+                                        "name": "콜라",
+                                        "price": 1000,
+                                        "description": "Option Description C"
+                                    },
+                                    {
+                                        "id": 8,
+                                        "name": "스프라이트",
+                                        "price": 1000,
+                                        "description": "Option Description C"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "category_name": "세트",
+                "main_menus": [
+                    {
+                        "id": 3,
+                        "name": "치킨 오버 라이스 세트",
+                        "price": 16700,
+                        "description": "Description 3",
+                        "image_url": "image3.jpg",
+                        "option_categories": [
+                            {
+                                "option_category_name": "사이드",
+                                "option_menus": [
+                                    {
+                                        "id": 9,
+                                        "name": "감자튀김",
+                                        "price": 1000,
+                                        "description": "Option Description A"
+                                    },
+                                    {
+                                        "id": 10,
+                                        "name": "나초",
+                                        "price": 1000,
+                                        "description": "Option Description B"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
             }
-          ]
-        }
-      ]
+        ]
     }
-  ]
 }
-
 ```
 
 
