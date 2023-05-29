@@ -14,3 +14,8 @@
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
 | GET | [Get menu details](https://github.com/SPQR-Project/backend/wiki/Get-menu-details) | `/menu_m/:restaurant_id/:branch_id/:table_number/:menu_id/`| |
+
+**Cart View**
+| Method | Feature | URL  | Complete
+| ----- |  ---- | ---- | ---- |
+| GET | [Get past orders](https://github.com/SPQR-Project/backend/wiki/Get-past-orders) | `/cart_m/:restaurant_id/:branch_id/:table_number/`| |
