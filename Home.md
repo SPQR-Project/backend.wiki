@@ -9,3 +9,7 @@
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
 | GET | [Get all menu](https://github.com/SPQR-Project/backend/wiki/Get-all-menu) | `/menu_m/:restaurant_id/:branch_id/:table_number/`|✅|
+**Menu Details View**
+| Method | Feature | URL  | Complete
+| ----- |  ---- | ---- | ---- |
+| GET | [Get menu details](https://github.com/SPQR-Project/backend/wiki/Get-all-menu) | '/menu_m/:restaurant_id/:branch_id/:table_number/:menu_id/'| |
