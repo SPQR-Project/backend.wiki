@@ -4,7 +4,7 @@
 |GET|`/menu_m/:restaurant_id/:branch_id/:table_number/`|`Mobile Default/Menu Screen`|
 
 - Trigger: Customer scans QR code, and the menu website opens up
-- Description: Gets current menu for a specific branch of a restaurant(gets table number from 
+- Description: Gets current menu for a specific branch of a restaurant
 
 ## ↘️ Response
 
