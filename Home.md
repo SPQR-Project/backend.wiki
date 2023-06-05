@@ -13,7 +13,7 @@
 **Menu Details View**
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
-| GET | [Get menu details](https://github.com/SPQR-Project/backend/wiki/Get-menu-details) | `/menu_m/:restaurant_id/:branch_id/:table_number/:menu_id/`| |
+| GET | [Get menu details](https://github.com/SPQR-Project/backend/wiki/Get-menu-details) | `/menu_m/:restaurant_id/:branch_id/:table_number/:menu_id/`|✅ |
 
 **Cart View**
 | Method | Feature | URL  | Complete
