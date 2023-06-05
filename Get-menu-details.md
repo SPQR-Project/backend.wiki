@@ -16,23 +16,46 @@ Route: `/menu_m/1/1/1/1/`
 {
     "status": 200,
     "success": true,
-    "message": "Get mobile Menu Details Success",
+    "message": "Get detail mobile Menu Success",
     "data": {
         "menu details": {
             "id": 1,
-            "name": "Main Menu 1",
-            "price": 20000,
-            "description": "Main Menu 1 Description",
-            "image_url": "Main Menu 1 Image URL",
+            "name": "콤보라이스",
+            "price": 11900,
+            "description": "Description 1",
+            "image_url": "image1.jpg",
             "option_categories": [
                 {
-                    "option_category_name": "Option Category 1",
+                    "option_category_name": "사이드",
                     "option_menus": [
                         {
                             "id": 1,
-                            "name": "Option Menu 1",
+                            "name": "감자튀김",
                             "price": 1000,
-                            "description": "Option menu 1 Description"
+                            "description": "Option Description A"
+                        },
+                        {
+                            "id": 2,
+                            "name": "나초",
+                            "price": 1000,
+                            "description": "Option Description B"
+                        }
+                    ]
+                },
+                {
+                    "option_category_name": "음료수",
+                    "option_menus": [
+                        {
+                            "id": 3,
+                            "name": "콜라",
+                            "price": 1000,
+                            "description": "Option Description C"
+                        },
+                        {
+                            "id": 4,
+                            "name": "스프라이트",
+                            "price": 1000,
+                            "description": "Option Description C"
                         }
                     ]
                 }
