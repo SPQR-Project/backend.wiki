@@ -17,7 +17,7 @@
       "table_number": 1,
      "main_menus": [
         {
-          "id"]: 1,
+          "id": 1,
           "price": 10000,
           "option_menus": [
             {
