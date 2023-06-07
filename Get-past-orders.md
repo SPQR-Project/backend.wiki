@@ -36,6 +36,7 @@ Route: `/cart_m/1/1/1/`
             [
                 {
                     "sub_order_id": 1,
+                    "order_status": "Accepted",
                     "main_menus": [
                         {
                             "name": "램 오버 라이스 (Lamb Over Rice",
@@ -55,6 +56,7 @@ Route: `/cart_m/1/1/1/`
                 },
                 {
                     "sub_order_id": 2,
+                    "order_status": "Pending",
                     "main_menus": [
                         {
                             "name": "치킨 오버 라이스 (Chicken Over Rice)",
@@ -74,6 +76,7 @@ Route: `/cart_m/1/1/1/`
                 },
                 {
                     "sub_order_id": 3,
+                    "order_status": "Pending",
                     "main_menus": [
                         {
                             "name": "콤보라이스 (Combo Rice)",
@@ -93,6 +96,7 @@ Route: `/cart_m/1/1/1/`
                 },
                 {
                     "sub_order_id": 5,
+                    "order_status": "Pending",
                     "main_menus": [
                         {
                             "name": "콤보라이스 (Combo Rice)",
