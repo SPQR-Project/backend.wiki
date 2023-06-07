@@ -20,126 +20,64 @@ Route: `/menu_m/1/1/1/`
     "data": {
         "menu": [
             {
-                "category_name": "메뉴",
+                "category_name": "인기 메뉴",
                 "main_menus": [
                     {
                         "id": 1,
-                        "name": "콤보라이스",
+                        "name": "콤보라이스 (Combo Rice)",
                         "price": 11900,
-                        "description": "Description 1",
-                        "image_url": "image1.jpg",
-                        "option_categories": [
-                            {
-                                "option_category_name": "사이드",
-                                "option_menus": [
-                                    {
-                                        "id": 1,
-                                        "name": "감자튀김",
-                                        "price": 1000,
-                                        "description": "Option Description A"
-                                    },
-                                    {
-                                        "id": 2,
-                                        "name": "나초",
-                                        "price": 1000,
-                                        "description": "Option Description B"
-                                    }
-                                ]
-                            },
-                            {
-                                "option_category_name": "음료수",
-                                "option_menus": [
-                                    {
-                                        "id": 3,
-                                        "name": "콜라",
-                                        "price": 1000,
-                                        "description": "Option Description C"
-                                    },
-                                    {
-                                        "id": 4,
-                                        "name": "스프라이트",
-                                        "price": 1000,
-                                        "description": "Option Description C"
-                                    }
-                                ]
-                            }
-                        ]
+                        "description": "바스마티라이스, 양상추, 토마토, 그릴에서 볶은 닭고기와 양고기, 화이트소스, 레드소스, 할라피뇨, 플랫브레드",
+                        "image_url": "https://spqr-menu.s3.ap-northeast-2.amazonaws.com/1/1.PNG"
                     },
                     {
                         "id": 2,
-                        "name": "치킨 오버 라이스",
+                        "name": "치킨 오버 라이스 (Chicken Over Rice)",
                         "price": 11700,
-                        "description": "Description 2",
-                        "image_url": "image2.jpg",
-                        "option_categories": [
-                            {
-                                "option_category_name": "사이드",
-                                "option_menus": [
-                                    {
-                                        "id": 5,
-                                        "name": "감자튀김",
-                                        "price": 1000,
-                                        "description": "Option Description A"
-                                    },
-                                    {
-                                        "id": 6,
-                                        "name": "나초",
-                                        "price": 1000,
-                                        "description": "Option Description B"
-                                    }
-                                ]
-                            },
-                            {
-                                "option_category_name": "음료수",
-                                "option_menus": [
-                                    {
-                                        "id": 7,
-                                        "name": "콜라",
-                                        "price": 1000,
-                                        "description": "Option Description C"
-                                    },
-                                    {
-                                        "id": 8,
-                                        "name": "스프라이트",
-                                        "price": 1000,
-                                        "description": "Option Description C"
-                                    }
-                                ]
-                            }
-                        ]
+                        "description": "바스마티라이스, 양상추, 토마토, 그릴에서 볶은 닭고기, 화이트소스, 레드소스, 할라피뇨, 플랫브레드",
+                        "image_url": "https://spqr-menu.s3.ap-northeast-2.amazonaws.com/1/2.PNG"
+                    },
+                    {
+                        "id": 3,
+                        "name": "램 오버 라이스 (Lamb Over Rice",
+                        "price": 11900,
+                        "description": "바스마티라이스, 양상추, 토마토, 그릴에서 볶은 양고기, 화이트소스, 레드소스, 할라피뇨, 플랫브레드",
+                        "image_url": "https://spqr-menu.s3.ap-northeast-2.amazonaws.com/1/3.PNG"
+                    },
+                    {
+                        "id": 4,
+                        "name": "램 라이스 랩 (Lamb Rice Wrap)",
+                        "price": 9900,
+                        "description": "",
+                        "image_url": "https://spqr-menu.s3.ap-northeast-2.amazonaws.com/1/4.PNG"
+                    },
+                    {
+                        "id": 5,
+                        "name": "치킨 라이스 랩 (Chicken Rice Wrap)",
+                        "price": 9700,
+                        "description": "",
+                        "image_url": "https://spqr-menu.s3.ap-northeast-2.amazonaws.com/1/5.PNG"
                     }
                 ]
             },
             {
+                "category_name": "메뉴",
+                "main_menus": []
+            },
+            {
                 "category_name": "세트",
-                "main_menus": [
-                    {
-                        "id": 3,
-                        "name": "치킨 오버 라이스 세트",
-                        "price": 16700,
-                        "description": "Description 3",
-                        "image_url": "image3.jpg",
-                        "option_categories": [
-                            {
-                                "option_category_name": "사이드",
-                                "option_menus": [
-                                    {
-                                        "id": 9,
-                                        "name": "감자튀김",
-                                        "price": 1000,
-                                        "description": "Option Description A"
-                                    },
-                                    {
-                                        "id": 10,
-                                        "name": "나초",
-                                        "price": 1000,
-                                        "description": "Option Description B"
-                                    }
-                                ]
-                            }
-                        ]
-                    }
-                ]
+                "main_menus": []
+            },
+            {
+                "category_name": "사이드 메뉴",
+                "main_menus": []
+            },
+            {
+                "category_name": "소스 종류",
+                "main_menus": []
+            },
+            {
+                "category_name": "음료",
+                "main_menus": []
             }
         ]
     }
