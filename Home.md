@@ -18,5 +18,5 @@
 **Cart View**
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
-| GET | [Get past orders](https://github.com/SPQR-Project/backend/wiki/Get-past-orders) | `/cart_m/:restaurant_id/:branch_id/:table_number/`| |
+| GET | [Get past orders](https://github.com/SPQR-Project/backend/wiki/Get-past-orders) | `/cart_m/:restaurant_id/:branch_id/:table_number/`| ✅ |
 | POST | [Post current order](https://github.com/SPQR-Project/backend/wiki/Post-current-order) | `/cart_m/:restaurant_id/:branch_id/:table_number/`| |
