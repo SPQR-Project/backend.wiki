@@ -8,13 +8,24 @@
 
 *Every post request is a sub_order. n sub_orders make up 1 order
 
+1. Get the latest order by "update_time" for the "table_number" and check if "order status" is "0" or "1".
+
 Scenario 1: If order is not active/"order status" is 0 in "orders" table for the table number. Physically, this means that this is a new customer sitting at the table, making the first order.
 
-1. Calculate the sum for the current order at the backend(In this case, only 1 sub_order exists, so the price for sub_order == order). We'll call this sum "Current Sum". 
-2. Insert data into "orders" table with 1 as "order status"(indicate that now order is active) and "Current Sum" as "total_price"
-3. Then, get the same id from "orders" table from the past insertion and insert data into "sub_orders" table with the "order status" as pending(indicate that the restaurant has received an order) and "Current Sum" as "partial_price". 
-4. Then, get the same id from "sub_orders" table from the past insertion and insert data into "order_items" table.
-5. Lastly, get the same id from "order_items" table from the past insertion and insert data into "order_items_options" table 
+2. Calculate the sum for the current order at the backend(In this case, only 1 sub_order exists, so the partial_price for sub_order == total_price of the order). We'll call this sum "Current Sum". 
+3. Insert data into "orders" table with 1 as "order status"(indicate that now order is active) and "Current Sum" as "total_price"
+4. Then, get the same id from "orders" table from the past insertion and insert data into "sub_orders" table with the "order status" as pending(indicate that the restaurant has received an order) and "Current Sum" as "partial_price". 
+5. Then, get the same id from "sub_orders" table from the past insertion and insert data into "order_items" table.
+6. Lastly, get the same id from "order_items" table from the past insertion and insert data into "order_items_options" table 
+
+Scenario 2: If order is active/"order status" is 1 in "orders" table for the table number. Physically, this means that this is a existing customer sitting at the table, making the nth order.
+
+2. Calculate the sum for the current order at the backend(In this case, n sub_order already exist, so the sum of the partial_price for sub_orders == total_price of the order). We'll call this sum "Current Sum". 
+3. Get the lastest "id" from the "orders" table for the "table_number"
+3. With the latest "id", add the "Current Sum" to the previous "total_price".
+4. Then, get the same id from "orders" table from the past insertion and insert data into "sub_orders" table with the "order status" as pending(indicate that the restaurant has received an order) and "Current Sum" as "partial_price". 
+5. Then, get the same id from "sub_orders" table from the past insertion and insert data into "order_items" table.
+6. Lastly, get the same id from "order_items" table from the past insertion and insert data into "order_items_options" table 
 
 - Table Hierachy: orders < sub_orders < order_items < order_item_options
 
