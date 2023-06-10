@@ -23,6 +23,7 @@ Current order is classified into three types:
 1. Create a whole new entry in the `order` table with the input current_order values. 
 - The `order_status` of `order` table will be 1. 
 - `total_price` will be the sum of the current order
+2. Create a new entry in the `suborder` table and the associated tables' (`order_items`, `order_item_options`) values with the input current_order values.
 
 **Case 2**: When the current `table_number` entry _does_ exist in the `order` table, and `order_status` of `order` table is `0`:
 1. Create a new entry in the `suborder` table and the associated tables' (`order_items`, `order_item_options`) values with the input current_order values.
