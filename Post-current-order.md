@@ -27,8 +27,8 @@ Current order is classified into three types:
 **Case 2**: When the current `table_number` entry _does_ exist in the `order` table, and `order_status` of `order` table is `0`:
 1. Create a new entry in the `suborder` table and the associated tables' (`order_items`, `order_item_options`) values with the input current_order values.
 2. Calculate the sum of the current order. 
-- `total_price` will be the sum of just the current order
-3. Update `order_status` of `order` table to 1, and the `updated_at` value.
+3. Get the `order_id` with the latest `updated_at` value.
+3. Update `order_status` of `order` table to 1, `total_price`, and the `updated_at` value.
 
 **Case 3**: When the current `table_number` entry _does_ exist in the `order` table, and `order_status` of `order` table is `1`.
 1. Create a new entry in the `suborder` table and the associated tables' (`order_items`, `order_item_options`) values with the input current_order values.
