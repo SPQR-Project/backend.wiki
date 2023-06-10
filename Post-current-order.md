@@ -42,15 +42,15 @@ Scenario 2: If order is active/"order status" is 1 in "orders" table for the tab
      "main_menus": [
         {
           "id": 1,
-          "price": 10000,
+          "price": 11900,
           "option_menus": [
             {
               "id": 1,
-              "price": 1000
+              "price": 0
             },
             {
               "id": 2,
-              "price": 1000
+              "price": 2500
             }
           ]
         }
