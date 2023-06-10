@@ -26,16 +26,16 @@ Current order is classified into three types:
 
 **Case 2**: When the current `table_number` entry _does_ exist in the `order` table, and `order_status` of `order` table is `0`:
 1. Create a new entry in the `suborder` table and the associated tables' (`order_items`, `order_item_options`) values with the input current_order values.
-2. Calculate the sum of the current order. 
-3. Get the `order_id` with the latest `updated_at` value.
-3. Update `order_status` of `order` table to 1, `total_price`, and the `updated_at` value.
+2. Get the `order_id` with the latest `updated_at` value.
+3. Calculate the sum of the current order and the `total_price` of the `order_id`.
+4. Update `order_status` of `order` table to 1, `total_price`, and the `updated_at` value.
 
 **Case 3**: When the current `table_number` entry _does_ exist in the `order` table, and `order_status` of `order` table is `1`.
 1. Create a new entry in the `suborder` table and the associated tables' (`order_items`, `order_item_options`) values with the input current_order values.
 2. Retrieve the `total_price` from the `order` table and add the current order's sum.
 3. Update the `order` table with the updated `total_price` and `updated_at` value.
 
-> The end of sub_order (meaning the order_status in `order` table to be updated back to `0`, and the `partial_price` will be reset to 0 as well) will be marked by the POST API from the web client when the server clicks on the 'order complete' button.
+> The end of sub_order (meaning the order_status in `order` table to be updated back to `0`) will be marked by the POST API from the web client when the server clicks on the 'order complete' button.
 
 
 ## Request Body
