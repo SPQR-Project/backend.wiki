@@ -9,14 +9,24 @@
 ## Request Body
 
 ```JSON
-"{
-    ""update_sub_order"": [
+Accepted:
+{
+    "update_sub_order": [
       {
-        ""sub_order_id"": 1,
-        ""order_status"": ""Accepted""
+        "sub_order_id": 1,
+        "order_status": "Accepted"
       }
     ]
-  }"
+}
+Pending:
+{
+    "update_sub_order": [
+      {
+        "sub_order_id": 1,
+        "order_status": "Pending"
+      }
+    ]
+}
 ```
 
 
