@@ -26,4 +26,4 @@
 **Default/Order View** 
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
-| GET | [Get all orders per table](https://github.com/SPQR-Project/backend/wiki/Get-all-orders-per-table) | `/order_w/:restaurant_id/:branch_id/`| |
+| GET | [Get all orders](https://github.com/SPQR-Project/backend/wiki/Get-all-orders) | `/order_w/:restaurant_id/:branch_id/`| |
