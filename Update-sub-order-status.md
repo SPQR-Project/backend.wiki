@@ -8,8 +8,8 @@
 
 ## Request Body
 
-```JSON
 Accepted:
+```JSON
 {
     "update_sub_order": [
       {
@@ -18,6 +18,8 @@ Accepted:
       }
     ]
 }
+```
+```JSON
 Pending:
 {
     "update_sub_order": [
