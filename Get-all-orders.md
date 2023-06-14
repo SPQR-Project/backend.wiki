@@ -4,7 +4,7 @@
 |GET|`/order_w/:restaurant_id/:branch_id/`|`Web Default/Order Screen`|
 
 - Trigger: Restaurant logs-in or clicks the order tab, the order screen open up
-- Description: Gets "Accepted" and "Pending" sub_orders for opened orders by table
+- Description: Gets "Accepted" and "Pending" sub_orders for opened orders by table, by branch, and by restaurant 
 
 ## ↘️ Response
 
