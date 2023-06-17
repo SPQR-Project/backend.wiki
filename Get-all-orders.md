@@ -24,7 +24,7 @@ Route: `/order_w/1/1/`
 ```
 
 IF OPENED ORDERS EXIST/AT LEAST 1 ORDER IS ACTIVE/AT LEAST 1 HAS ORDER_STATUS OF 1: 
-Route: `/cart_m/1/1/1/`
+Route: `/order_w/1/1/`
 * Returns ALL suborders
 ```JSON
 {
