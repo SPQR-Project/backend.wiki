@@ -29,5 +29,3 @@
 | ----- |  ---- | ---- | ---- |
 | GET | [Get all orders](https://github.com/SPQR-Project/backend/wiki/Get-all-orders) | `/order_w/:restaurant_id/:branch_id/`|✅|
 | PUT | [Update order status](https://github.com/SPQR-Project/backend/wiki/Update-order-status) | `/order_w/:restaurant_id/:branch_id/`|✅|
-| PUT | [Update order status](https://github.com/SPQR-Project/backend/wiki/Update-sub-order-status) | `/order_w/:restaurant_id/:branch_id/`| |
-| PUT | [Update order status](https://github.com/SPQR-Project/backend/wiki/Update-order-status) | `/order_w/:restaurant_id/:branch_id/`| |
