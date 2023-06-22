@@ -19,13 +19,13 @@ Accepted:
     ]
 }
 ```
-Pending:
+Rejected:
 ```JSON
 {
     "update_sub_order": [
       {
         "sub_order_id": 1,
-        "order_status": "Pending"
+        "order_status": "Rejected"
       }
     ]
 }
