@@ -42,6 +42,6 @@ Route: `/order_w/:restaurant_id/:branch_id/`
 {
     "status": 200,
     "success": true,
-    "message": "Sub-order successfully updated"
+    "message": "Sub-order successfully updated for sub-order id {id}"
 }
 ```
