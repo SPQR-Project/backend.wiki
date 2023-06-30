@@ -3,17 +3,20 @@
 - [API Specifications](https://docs.google.com/spreadsheets/u/1/d/1K0lhYTUBM3vKsy73GGHFhhwM4FKYeNbyPBb-KztJ-VU/edit)
 
 ## APIs
-### Mobile
+### Universal
 
-**Default/Menu View** 
+**Web/Mobile Menu View** 
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
 | GET | [Get all menu](https://github.com/SPQR-Project/backend/wiki/Get-all-menu) | `/menu_m/:restaurant_id/:branch_id/:table_number/`|✅|
 
-**Menu Details View**
+**Web/Mobile Menu Details View**
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
 | GET | [Get menu details](https://github.com/SPQR-Project/backend/wiki/Get-menu-details) | `/menu_m/:restaurant_id/:branch_id/:table_number/:menu_id/`|✅|
+
+
+### Mobile
 
 **Cart View**
 | Method | Feature | URL  | Complete
