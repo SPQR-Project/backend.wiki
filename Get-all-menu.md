@@ -14,22 +14,6 @@ Route: `/menu/1/1/1/`
 ### 🔵 success 
 
 ```JSON
-
-|Method|url|view|
-|------|---|---|
-|GET|`/menu/:restaurant_id/:branch_id/:table_number/`|`Mobile Default/Menu Screen`,`Web Menu Screen`|
-
-- Trigger: Customer scans QR code, and the menu website opens up, Restaurant opens the menu screen
-- Description: Gets current menu for a specific branch of a restaurant
-- Order: Sort main_menu_categories, main_menus by their display order.
-
-## ↘️ Response
-
-Route: `/menu/1/1/1/`
-
-### 🔵 success 
-
-```JSON
 {
     "status": 200,
     "success": true,
