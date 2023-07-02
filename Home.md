@@ -37,4 +37,4 @@
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
 | PUT | [Update menu status](https://github.com/SPQR-Project/backend/wiki/Update-menu-status) | `/menu_w/:restaurant_id/:branch_id/`||
-| DELETE | [Delete menu/category](https://github.com/SPQR-Project/backend/wiki/Delete-menu-category) | `/menu_w/:restaurant_id/:branch_id/`||
+| DELETE | [Delete menu or category](https://github.com/SPQR-Project/backend/wiki/Delete-menu-or-category) | `/menu_w/:restaurant_id/:branch_id/`||
