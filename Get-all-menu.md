@@ -5,7 +5,7 @@
 
 - Trigger: Customer scans QR code, and the menu website opens up, Restaurant opens the menu screen
 - Description: Gets current menu for a specific branch of a restaurant
-- Order: Sort main_menu_categories, main_menus by their display order.
+- Order: Sorts main_menu_categories, main_menus by their display order
 
 ## ↘️ Response
 
