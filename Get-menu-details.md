@@ -3,8 +3,9 @@
 |------|---|---|
 |GET|`/menu_m/:restaurant_id/:branch_id/:table_number/:menu_id/`|`Mobile Menu Details Screen`|
 
-- Trigger: Customer clicks on a specific menu, and the menu details open up
+- Trigger: Customer clicks on a specific menu, and the menu details open up, Restaruant clicks on a specific menu, and the menu details open up
 - Description: Gets details of the selected menu
+- Order: 
 
 ## ↘️ Response
 
