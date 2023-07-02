@@ -8,12 +8,12 @@
 **Web/Mobile Menu View** 
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
-| GET | [Get all menu](https://github.com/SPQR-Project/backend/wiki/Get-all-menu) | `/menu_m/:restaurant_id/:branch_id/:table_number/`|✅|
+| GET | [Get all menu](https://github.com/SPQR-Project/backend/wiki/Get-all-menu) | `/menu/:restaurant_id/:branch_id/:table_number/`|✅|
 
 **Web/Mobile Menu Details View**
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
-| GET | [Get menu details](https://github.com/SPQR-Project/backend/wiki/Get-menu-details) | `/menu_m/:restaurant_id/:branch_id/:table_number/:menu_id/`|✅|
+| GET | [Get menu details](https://github.com/SPQR-Project/backend/wiki/Get-menu-details) | `/menu/:restaurant_id/:branch_id/:table_number/:menu_id/`|✅|
 
 
 ### Mobile
