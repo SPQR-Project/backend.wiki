@@ -5,7 +5,7 @@
 
 Order
 - Trigger: Restaruant clicks on complete payment button in table details modal, and order status is updated in the database.
-- Description: Puts the order status to 0 in the database.Puts the order status to 0 in the database. 
+- Description: Puts the order status to 0 in the database.
 
 
 Sub_Order
