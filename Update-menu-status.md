@@ -42,6 +42,6 @@ Route: `/order_w/:restaurant_id/:branch_id/`
 {
     "status": 200,
     "success": true,
-    "message": ""Status successfully closed for menu id {menu_id} and branch id {branch_id}"
+    "message": "Status successfully closed for menu id {menu_id} and branch id {branch_id}"
 }
 ```
