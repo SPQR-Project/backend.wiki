@@ -22,7 +22,7 @@ Route: `/menu/1/1/1/`
         "menu": [
             {
                 "category_name": "인기 메뉴",
-		“display_order”: 1
+		"display_order": 1
                 "main_menus": [
                     {
                         "id": 1,
@@ -38,7 +38,7 @@ Route: `/menu/1/1/1/`
                         "name": "치킨 오버 라이스 (Chicken Over Rice)",
                         "price": 11700,
                         "description": "바스마티라이스, 양상추, 토마토, 그릴에서 볶은 닭고기, 화이트소스, 레드소스, 할라피뇨, 플랫브레드",
-                        "image_url": "https://spqr-menu.s3.ap-northeast-2.amazonaws.com/1/2.PNG”,
+                        "image_url": "https://spqr-menu.s3.ap-northeast-2.amazonaws.com/1/2.PNG",
 			"display_order": 2,
 			"order_status": 1
                     },
