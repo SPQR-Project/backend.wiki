@@ -34,14 +34,14 @@ Route: `/menu/1/1/1/1/`
                             "id": 1,
                             "name": "감자튀김",
                             "price": 1000,
-                            "description": "Option Description A”,
+                            "description": "Option Description A",
 			     "display_order": 1,
                         },
                         {
                             "id": 2,
                             "name": "나초",
                             "price": 1000,
-                            "description": "Option Description B”,
+                            "description": "Option Description B",
 		 	     "display_order": 2,
                         }
                     ]
@@ -54,14 +54,14 @@ Route: `/menu/1/1/1/1/`
                             "id": 3,
                             "name": "콜라",
                             "price": 1000,
-                            "description": "Option Description C”,
+                            "description": "Option Description C",
 			     "display_order": 1,
                         },
                         {
                             "id": 4,
                             "name": "스프라이트",
                             "price": 1000,
-                            "description": "Option Description C”,
+                            "description": "Option Description C",
 		            "display_order": 2,
                         }
                     ]
