@@ -32,3 +32,9 @@
 | ----- |  ---- | ---- | ---- |
 | GET | [Get all orders](https://github.com/SPQR-Project/backend/wiki/Get-all-orders) | `/order_w/:restaurant_id/:branch_id/`|✅|
 | PUT | [Update order status](https://github.com/SPQR-Project/backend/wiki/Update-order-status) | `/order_w/:restaurant_id/:branch_id/`|✅|
+
+**Menu View** 
+| Method | Feature | URL  | Complete
+| ----- |  ---- | ---- | ---- |
+| PUT | [Update menu status](https://github.com/SPQR-Project/backend/wiki/Update-menu-status) | `/menu_w/:restaurant_id/:branch_id/`||
+| DELETE | [Delete menu/category](https://github.com/SPQR-Project/backend/wiki/Delete-menu-category) | `/menu_w/:restaurant_id/:branch_id/`||
