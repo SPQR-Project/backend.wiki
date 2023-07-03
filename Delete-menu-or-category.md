@@ -8,10 +8,6 @@
 - Conditional Statement: First key value is used to determin whether its a category delete or menu delete
 - Request type 1: menu_category_delete, type 0: menu
 
-## Request Body
-
-Route: `/menu_w/:restaurant_id/:branch_id/`
-
 
 ## ↘️ Response
 
