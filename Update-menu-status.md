@@ -41,6 +41,7 @@ Route: `/menu_w/:restaurant_id/:branch_id/`
 {
     "status": 200,
     "success": true,
-    "message": "active successfully updated for menu id {menu_id} and branch id {branch_id}"
+    "message": "Menu active status successfully updated for res_id: 1, branch_id: 1, and menu_id: 3"
+
 }
 ```
