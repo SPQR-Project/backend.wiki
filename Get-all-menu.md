@@ -141,6 +141,30 @@ Route: `/menu/1/1/1/`
                 ]
             },
             {
+                "category_name": "사이드 메뉴",
+                "display_order": 3,
+                "main_menus": [
+                    {
+                        "id": 20,
+                        "name": "베이컨 치즈 프라이즈 (Bacon Cheese Fries)",
+                        "price": 8400,
+                        "description": "",
+                        "image_url": "",
+                        "display_order": 1,
+                        "menu_status": true
+                    },
+                    {
+                        "id": 21,
+                        "name": "케이준 핫 프라이즈 (Cajun Hot Fries)",
+                        "price": 8400,
+                        "description": "",
+                        "image_url": "",
+                        "display_order": 2,
+                        "menu_status": true
+                    }
+                ]
+            },
+            {
                 "category_name": "세트",
                 "display_order": 4,
                 "main_menus": [
@@ -205,30 +229,6 @@ Route: `/menu/1/1/1/`
                         "description": "램 랩 샌드위치 + 감자튀김 or 나쵸, 음료 선택",
                         "image_url": "",
                         "display_order": 7,
-                        "menu_status": true
-                    }
-                ]
-            },
-            {
-                "category_name": "사이드 메뉴",
-                "display_order": 3,
-                "main_menus": [
-                    {
-                        "id": 20,
-                        "name": "베이컨 치즈 프라이즈 (Bacon Cheese Fries)",
-                        "price": 8400,
-                        "description": "",
-                        "image_url": "",
-                        "display_order": 1,
-                        "menu_status": true
-                    },
-                    {
-                        "id": 21,
-                        "name": "케이준 핫 프라이즈 (Cajun Hot Fries)",
-                        "price": 8400,
-                        "description": "",
-                        "image_url": "",
-                        "display_order": 2,
                         "menu_status": true
                     }
                 ]
