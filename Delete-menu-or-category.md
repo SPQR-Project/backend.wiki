@@ -11,7 +11,7 @@
 
 ## ↘️ Response
 
-Route: `/menu_w/:restaurant_id/:branch_id/`
+Route: `/menu_w/:restaurant_id/:branch_id/request_type/:request_id`
 
 ### 🔵 success 
 
