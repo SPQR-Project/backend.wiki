@@ -15,7 +15,7 @@ Route: `/menu_w/:restaurant_id/:branch_id/edit`
 {
   "create_menu_category": {
     "category_name": "name",
-    "display_order": "max + 1"
+    "display_order": 2
   }
 }
 ```
