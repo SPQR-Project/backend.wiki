@@ -42,5 +42,5 @@
 **Menu Edit View** 
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
-| POST | [Create new category](https://github.com/SPQR-Project/backend/wiki/Create-new-category) | `/menu_w/:restaurant_id/:branch_id/edit`||
+| POST | [Create new category](https://github.com/SPQR-Project/backend/wiki/Create-new-category) | `/menu_w/:restaurant_id/:branch_id/edit`|✅|
 | PUT | [Edit display order](https://github.com/SPQR-Project/backend/wiki/Edit-display-order) |  `/menu_w/:restaurant_id/:branch_id/edit`||
