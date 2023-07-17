@@ -1,7 +1,7 @@
 
 |Method|url|view|
 |------|---|---|
-|POST|`/menu_w/:restaurant_id/:branch_id/edit`|`Web Menu Edit Screen`|
+|PUT|`/menu_w/:restaurant_id/:branch_id/edit`|`Web Menu Edit Screen`|
 
 Order
 - Trigger: Restaurant(only HQ has permission) clicks on order edit complete button
@@ -15,22 +15,22 @@ Route: `/menu_w/:restaurant_id/:branch_id/edit`
 {
   "category_edit": [
     {
-      "id": 1, 
-      "display_order": 3
+      "id": 23, 
+      "display_order": 8
     },
     {
-      "id": 2,
-      "display_order": 4
+      "id": 24,
+      "display_order": 7
     }
   ],
   "menu_edit": [
     {
-      "id": 1, 
-      "display_order": 3
+      "id": 36, 
+      "display_order": 11
     },
     {
-      "id": 2, 
-      "display_order": 6
+      "id": 37, 
+      "display_order": 10
     }
   ]
 }
@@ -47,6 +47,6 @@ Route: `/menu_w/:restaurant_id/:branch_id/edit`
 {
     "status": 200,
     "success": true,
-    "message": "Display order successfully updated for menu category id: {menu_category_id 1, menu_category_id 2, menu_category_id 3...} and menu id: {menu_id 1, menu_id 2, menu_id 3}"
+    "message": "Display order successfully updated for category id: 23,24 and menu id: 36,37"
 }
 ```
