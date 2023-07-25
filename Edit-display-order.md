@@ -1,13 +1,13 @@
 
 |Method|url|view|
 |------|---|---|
-|PUT|`/menu_w/:restaurant_id/:branch_id/edit`|`Web Menu Edit Screen`|
+|PUT|`/menu_w/:restaurant_id/:branch_id/display_order`|`Web Menu Edit Screen`|
 
 Order
 - Trigger: Restaurant(only HQ has permission) clicks on order edit complete button
 - Description: Puts updated display orders in the database for both menu and menu category
 
-Route: `/menu_w/:restaurant_id/:branch_id/edit`
+Route: `/menu_w/:restaurant_id/:branch_id/display_order`
 
 ## Request Body
 
@@ -39,7 +39,7 @@ Route: `/menu_w/:restaurant_id/:branch_id/edit`
 
 ## ↘️ Response
 
-Route: `/menu_w/:restaurant_id/:branch_id/edit`
+Route: `/menu_w/:restaurant_id/:branch_id/display_order`
 
 ### 🔵 success 
 
