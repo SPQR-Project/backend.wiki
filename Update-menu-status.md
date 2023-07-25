@@ -1,14 +1,14 @@
 
 |Method|url|view|
 |------|---|---|
-|PUT|`/menu_w/:restaurant_id/:branch_id/`|`Web Menu Screen`|
+|PUT|`/menu_w/:restaurant_id/:branch_id/status`|`Web Menu Screen`|
 
 - Trigger: Restaurant(only branch has permission) clicks on menu resume or stop button
 - Description: Puts the active to 1 when resuming and 0 when stopping in the database.
 
 ## Request Body
 
-Route: `/menu_w/:restaurant_id/:branch_id/`
+Route: `/menu_w/:restaurant_id/:branch_id/status`
 
 Resuming:
 ```JSON
@@ -33,7 +33,7 @@ Stopping:
 
 ## ↘️ Response
 
-Route: `/menu_w/:restaurant_id/:branch_id/`
+Route: `/menu_w/:restaurant_id/:branch_id/status`
 
 ### 🔵 success 
 
