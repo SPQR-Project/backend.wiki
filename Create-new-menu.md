@@ -8,8 +8,6 @@ Order
 - Description: Post a new menu in the database. In this case, the default display_order for will be the current max + 1(calulated in the front end)
 - Impacted tables: main category -> main menu -> option category -> option menu, branch_menu_status
 
-Route: `/menu_w/:restaurant_id/:branch_id/category`
-
 ## Request Body
 
 Form data
@@ -39,6 +37,7 @@ Option categories:
       },
       {
           "option_category_name": "음료",
+          "display_order": 2,
           "option_menus": [
               {
                   "name": "사이다",
@@ -54,6 +53,7 @@ Option categories:
       },
       {
           "option_category_name": "",
+          "display_order": 0,
           "option_menus": [
               {
                   "name": "",
@@ -117,7 +117,6 @@ Option categories:
 
 ## ↘️ Response
 
-Route: `/menu_w/:restaurant_id/:branch_id/category`
 
 ### 🔵 success 
 
