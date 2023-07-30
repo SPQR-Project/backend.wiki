@@ -1,5 +1,5 @@
 
-- **Endpoint: https//52.78.33.141:8080**
+- **Endpoint: http://52.78.33.141:8080**
 - [API Specifications](https://docs.google.com/spreadsheets/u/1/d/1K0lhYTUBM3vKsy73GGHFhhwM4FKYeNbyPBb-KztJ-VU/edit)
 
 ## APIs
