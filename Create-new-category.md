@@ -1,7 +1,7 @@
 
 |Method|url|view|
 |------|---|---|
-|POST|`/menu_w/:restaurant_id/:branch_id/category`|`Web Menu Edit Screen`|
+|POST|`/menu_w/:restaurant_id/:branch_id/category`|`Web Menu Display Order Edit Screen`|
 
 Order
 - Trigger: Restaurant(only HQ has permission) clicks on submit new menu_category button
