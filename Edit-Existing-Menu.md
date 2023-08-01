@@ -5,7 +5,7 @@
 
 Order
 - Trigger: Restaurant(only HQ has permission) clicks on submit updated menu button
-- Description: Post an update to an existing menu in the database. In this case, the default display_order for will be the current max + 1 (calculated in the front end)
+- Description: Post an update to an existing menu in the database. 
 - Impacted tables: main category -> main menu -> option category -> option menu, branch_menu_status
 * All request is sent under the assumption that the branch_id exists already.
 
