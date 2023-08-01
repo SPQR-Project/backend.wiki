@@ -67,8 +67,6 @@ Option categories:
               }
           ]
       }
-    ]
-  }
 ]
 ```
 
