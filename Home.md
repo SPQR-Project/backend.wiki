@@ -39,10 +39,18 @@
 | PUT | [Update menu status](https://github.com/SPQR-Project/backend/wiki/Update-menu-status) | `/menu_w/:restaurant_id/:branch_id/status`|✅|
 | DELETE | [Delete menu or category](https://github.com/SPQR-Project/backend/wiki/Delete-menu-or-category) | `/menu_w/:restaurant_id/:branch_id/request_type/:request_id`|✅|
 
-**Menu Edit View** 
+**Menu Display Order Edit View** 
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
 | POST | [Create new category](https://github.com/SPQR-Project/backend/wiki/Create-new-category) | `/menu_w/:restaurant_id/:branch_id/category`|✅|
 | PUT | [Edit display order](https://github.com/SPQR-Project/backend/wiki/Edit-display-order) |  `/menu_w/:restaurant_id/:branch_id/display_order`|✅|
+
+**Menu Create View** 
+| Method | Feature | URL  | Complete
+| ----- |  ---- | ---- | ---- |
 | POST | [Create new menu](https://github.com/SPQR-Project/backend/wiki/Create-new-menu) | `/menu_w/:restaurant_id/:branch_id/menu`|✅|
+
+**Menu Edit View** 
+| Method | Feature | URL  | Complete
+| ----- |  ---- | ---- | ---- |
 | PUT | [Edit menu](https://github.com/SPQR-Project/backend/wiki/Edit-Existing-Menu) |  `/menu_w/:restaurant_id/:branch_id/:menu_id/menu`|✅|
