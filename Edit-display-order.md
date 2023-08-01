@@ -1,7 +1,7 @@
 
 |Method|url|view|
 |------|---|---|
-|PUT|`/menu_w/:restaurant_id/:branch_id/display_order`|`Web Menu Edit Screen`|
+|PUT|`/menu_w/:restaurant_id/:branch_id/display_order`|`Web Menu Display Order Edit Screen`|
 
 Order
 - Trigger: Restaurant(only HQ has permission) clicks on order edit complete button
