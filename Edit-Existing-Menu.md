@@ -59,7 +59,7 @@ Option categories:
       },
       {
           "option_category_name": "",
-          "display_order": 0,
+          "display_order": 3,
           "option_menus": [
               {
                   "name": "",
@@ -109,7 +109,7 @@ Option categories:
       },
       {
           "option_category_name": "",
-          "display_order": 1,
+          "display_order": 3,
           "option_menus": [
               {
                   "name": "",
@@ -118,8 +118,7 @@ Option categories:
               }
           ]
       }
-  ]
-}
+]
 ```
 
 
