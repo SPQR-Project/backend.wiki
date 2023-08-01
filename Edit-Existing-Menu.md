@@ -94,6 +94,7 @@ Option categories:
       },
       {
           "option_category_name": "음료",
+          "display_order": 2,
           "option_menus": [
               {
                   "name": "사이다",
@@ -109,10 +110,12 @@ Option categories:
       },
       {
           "option_category_name": "",
+          "display_order": 1,
           "option_menus": [
               {
                   "name": "",
-                  "price": 0
+                  "price": 0,
+                  "display_order": 1
               }
           ]
       }
