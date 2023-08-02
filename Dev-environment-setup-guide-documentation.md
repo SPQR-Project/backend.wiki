@@ -9,7 +9,9 @@ spqr/
 ├── package-lock.json
 ├── app.js
 ├── .gitignore
-├── README.md
+├── config/
+│   ├── config.json
+│   ├── s3.json
 ├── models/
 │   ├── index.js
 │   ├── main_menus.js
@@ -42,7 +44,7 @@ spqr/
 
 - services/:  holds service modules responsible for interacting with the models and encapsulating the business logic. These services are used by the controllers to handle complex operations, data validation, or any other business logic that doesn't directly belong in the controllers. The actual logics are implemented in this file.
 
-
+- config/: holds all the credentials for resource access. Does not get uploaded to git repository and kept locally. This file also needs to get manually added to the repository in the Linux environment for the app to properly run.
 
 ## Connecting to Linux instance with SSH
 * [Documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html)
