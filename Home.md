@@ -53,4 +53,4 @@
 **Menu Edit View** 
 | Method | Feature | URL  | Complete
 | ----- |  ---- | ---- | ---- |
-| PUT | [Edit menu](https://github.com/SPQR-Project/backend/wiki/Edit-Existing-Menu) |  `/menu_w/:restaurant_id/:branch_id/:menu_id/menu`|✅|
+| PUT | [Edit menu](https://github.com/SPQR-Project/backend/wiki/Edit-Menu) |  `/menu_w/:restaurant_id/:branch_id/:menu_id/menu`|✅|
